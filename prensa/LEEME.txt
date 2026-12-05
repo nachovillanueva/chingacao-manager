@@ -1,14 +1,21 @@
-Fotos de perfil de los periodistas y portales del Diario.
-Poné acá una imagen cuadrada (ideal 200x200, formato .webp) con estos nombres:
+Fotos de perfil del Diario. Imágenes cuadradas (ideal 200x200, .webp). Si falta una, se ven las iniciales.
 
-fabrizio.webp    Fabrizio Romano (@FabrizioRomano, X)
-charrua.webp     Fútbol Charrúa (@FutbolCharrua, Instagram)
-ensobrador.webp  Radio El Ensobrador (Federico Friosan, Rodrigo Friomano)
-carve.webp       Radio Carve (Martín Merquero)
-maldini.webp     Mundo Maldini (Julio Maldini, YouTube)
-varzzzky.webp    VARZZZKY (@VARZZZKY, X)
-beltran.webp     Moneda Beltrán (X, Instagram)
-espn.webp        ESPN (Pollo Vignolo, Mariano Closs)
-azzaro.webp      Flavio Azzaro (YouTube)
+1) Foto principal de cada medio o persona (carpeta prensa/):
+fabrizio.webp    Fabrizio Romano
+charrua.webp     Fútbol Charrúa
+ensobrador.webp  Radio El Ensobrador
+carve.webp       Radio Carve
+maldini.webp     Mundo Maldini
+varzzzky.webp    VARZZZKY
+beltran.webp     Moneda Beltrán
+espn.webp        ESPN
+azzaro.webp      Flavio Azzaro
 
-Si falta una foto, se ven las iniciales.
+2) Periodistas de cada medio (carpeta prensa/periodistas/): salen con su cara y el logo del medio chiquito.
+federico-friosan.webp, rodrigo-friomano.webp   (El Ensobrador)
+martin-merquero.webp                           (Radio Carve)
+julio-maldini.webp                             (Mundo Maldini)
+pollo-vignolo.webp, mariano-closs.webp         (ESPN)
+
+3) Logos chiquitos (carpeta prensa/logos/), mismo nombre que el medio: ensobrador.webp, carve.webp, espn.webp,
+maldini.webp, y para las personas el logo de su cadena o red (ej. beltran.webp, fabrizio.webp = logo de X).
