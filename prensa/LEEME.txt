@@ -1,0 +1,14 @@
+Fotos de perfil de los periodistas y portales del Diario.
+Poné acá una imagen cuadrada (ideal 200x200, formato .webp) con estos nombres:
+
+fabrizio.webp    Fabrizio Romano (@FabrizioRomano, X)
+charrua.webp     Fútbol Charrúa (@FutbolCharrua, Instagram)
+ensobrador.webp  Radio El Ensobrador (Federico Friosan, Rodrigo Friomano)
+carve.webp       Radio Carve (Martín Merquero)
+maldini.webp     Mundo Maldini (Julio Maldini, YouTube)
+varzzzky.webp    VARZZZKY (@VARZZZKY, X)
+beltran.webp     Moneda Beltrán (X, Instagram)
+espn.webp        ESPN (Pollo Vignolo, Mariano Closs)
+azzaro.webp      Flavio Azzaro (YouTube)
+
+Si falta una foto, se ven las iniciales.
