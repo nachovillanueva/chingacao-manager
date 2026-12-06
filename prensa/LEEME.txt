@@ -6,7 +6,6 @@ charrua.webp     Fútbol Charrúa
 ensobrador.webp  Radio El Ensobrador
 carve.webp       Radio Carve
 maldini.webp     Mundo Maldini
-varzzzky.webp    VARZZZKY
 beltran.webp     Moneda Beltrán
 espn.webp        ESPN
 azzaro.webp      Flavio Azzaro
@@ -18,4 +17,6 @@ julio-maldini.webp                             (Mundo Maldini)
 pollo-vignolo.webp, mariano-closs.webp         (ESPN)
 
 3) Logos chiquitos (carpeta prensa/logos/), mismo nombre que el medio: ensobrador.webp, carve.webp, espn.webp,
-maldini.webp, y para las personas el logo de su cadena o red (ej. beltran.webp, fabrizio.webp = logo de X).
+maldini.webp, charrua.webp; beltran.webp = ESPN. Fabrizio y Azzaro van sin logo.
+
+4) Presidentes y DT (carpeta personas/): pres-IND, pres-FUM, pres-BLK, pres-BUR, dt-IND, dt-FUM, dt-BLK, dt-BUR (.webp).
